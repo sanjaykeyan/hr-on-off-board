@@ -62,9 +62,9 @@ export default function Home() {
               <a href="#features" className="text-blue-100 hover:text-blue-300 transition font-medium">Features</a>
               <a href="#how-it-works" className="text-blue-100 hover:text-blue-300 transition font-medium">How it Works</a>
               <a href="#benefits" className="text-blue-100 hover:text-blue-300 transition font-medium">Benefits</a>
-              <button className="px-6 py-2 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white rounded-full hover:shadow-2xl hover:shadow-purple-500/50 hover:scale-105 transition font-semibold">
+              <a href="/dashboard" className="px-6 py-2 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white rounded-full hover:shadow-2xl hover:shadow-purple-500/50 hover:scale-105 transition font-semibold">
                 Get Started
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -96,9 +96,9 @@ export default function Home() {
                 first-day experiences for every new hire.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                <button className="px-8 py-4 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white rounded-full font-semibold hover:shadow-2xl hover:shadow-purple-500/50 hover:scale-105 transition transform">
+                <a href="/dashboard" className="px-8 py-4 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white rounded-full font-semibold hover:shadow-2xl hover:shadow-purple-500/50 hover:scale-105 transition transform text-center">
                   Start Free Trial
-                </button>
+                </a>
                 <button className="px-8 py-4 glass-effect text-blue-300 rounded-full font-semibold hover:bg-white/10 hover:border-blue-300/50 transition group">
                   Watch Demo <span className="group-hover:translate-x-1 transition inline-block ml-2">→</span>
                 </button>
@@ -360,9 +360,9 @@ export default function Home() {
             Join thousands of companies using AI to create exceptional employee experiences
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="px-8 py-4 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white rounded-full font-semibold hover:shadow-2xl hover:shadow-purple-500/50 hover:scale-105 transition transform">
+            <a href="/dashboard" className="px-8 py-4 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white rounded-full font-semibold hover:shadow-2xl hover:shadow-purple-500/50 hover:scale-105 transition transform text-center">
               Start Free Trial
-            </button>
+            </a>
             <button className="px-8 py-4 glass-effect text-blue-300 rounded-full font-semibold hover:bg-white/10 hover:border-blue-300/50 transition group">
               Schedule a Demo <span className="group-hover:translate-x-1 transition inline-block ml-2">→</span>
             </button>
